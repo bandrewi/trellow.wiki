@@ -1,4 +1,4 @@
-![Trellow](https://user-images.githubusercontent.com/92858393/167687955-6780b3c1-5edb-44c8-84b7-a41cc2ccfe03.png)
+![Trellow](https://user-images.githubusercontent.com/92858393/167741395-f0a8f54c-e3f3-4c1f-bd1e-f0195ccb5f2e.png)
 
 # Users
 column name | type | constraints
@@ -40,6 +40,7 @@ column name | type | constraints
 id | integer | primary key
 order | integer | not null
 title | string | not null
+description | string |
 user_id | integer | not null
 list_id | integer | not null
 created_at | datetime |
