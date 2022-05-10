@@ -45,4 +45,4 @@ list_id | integer | not null
 created_at | datetime |
 updated_at | datetime |
 * user_id references Users table
-*list_id references Lists table
+* list_id references Lists table
