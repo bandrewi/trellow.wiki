@@ -1,1 +1,1 @@
-https://dbdiagram.io/d/624a9e8ed043196e39ebbf63
+![](https://dbdiagram.io/d/624a9e8ed043196e39ebbf63)
