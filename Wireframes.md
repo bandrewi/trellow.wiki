@@ -7,7 +7,7 @@
 # Boards Page
 ![image](https://user-images.githubusercontent.com/92858393/167671321-78628e0a-63fa-489e-af58-a4b7f847ee92.png)
 
-#Board Page
+# Board Page
 ![image](https://user-images.githubusercontent.com/92858393/167671214-8fc30ede-66ce-41f9-bc93-5356314f4b3e.png)
 
 
