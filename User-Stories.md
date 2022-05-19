@@ -13,14 +13,14 @@ As a current logged-in user:
 As a current logged-in user:
 * C: I want to be able to add a list to my board so that I can have separate categories for organization
 * R: I want to see all the lists I have created so that I can begin adding cards to them
-* U: I want to be able to update the title or change the ordering of the lists because the title or ordering needs to be changed
+* U: I want to be able to update the title because the title needs to be changed
 * D: I want to be able to delete lists so I can remove lists I no longer have a need for
 
 # Cards
 As a logged-in user:
 * C: I want to be able to add a card to my list so that I can track my tasks
 * R: I'd like to see the cards I have created so I know what the current state the tasks are in
-* U: I want to be able to update the card description because the previous description needed to be changed
+* U: I want to be able to update the card title because the previous title needed to be changed
 * D: I want to be able to delete cards so I can remove cards I no longer have a need for
 
 
